@@ -10,4 +10,4 @@ _**dev**_- in development branch.
 
 _**feature/feature-name**_- new task branch. Whenever you work on a new thing, create a branch with such name.
 
-_**bug-fix/fix-name**_- for fixing a bug, a new branch should also be created
+_**bug-fix/fix-name**_- for fixing a bug, a new branch should also be created.

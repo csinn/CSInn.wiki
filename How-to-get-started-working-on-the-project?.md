@@ -7,7 +7,7 @@ When you start working on a task, create a new branch from the dev branch. Make 
 ### Branch naming guidelines
 **_master_**- main branch. This branch will be in production.
 
-_**dev**_(https://github.com/csinn/CSInn/tree/dev) - in development branch.
+_**[dev](https://github.com/csinn/CSInn/tree/dev)**_ - in development branch.
 
 _**feature/feature-name**_- new task branch. Whenever you work on a new thing, create a branch with such name.
 
